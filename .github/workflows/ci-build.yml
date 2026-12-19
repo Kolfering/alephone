@@ -86,6 +86,7 @@ jobs:
           test_application_parameters: "--nogl"
         env:
           SDL_VIDEODRIVER: dummy
+          SDL_AUDIODRIVER: dummy
           
   mac-osx-arm:
     if: github.event_name != 'pull_request' ||
@@ -106,6 +107,7 @@ jobs:
           test_application_parameters: "--nogl"
         env:
           SDL_VIDEODRIVER: dummy
+          SDL_AUDIODRIVER: dummy
           
   windows-x64:
     if: github.event_name != 'pull_request' ||

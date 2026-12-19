@@ -96,6 +96,7 @@ void OpenALManager::RenderAudio() {
 
 		if (SDL_QueueAudio(sdl_audio_device_id, buffer.data(), static_cast<Uint32>(buffer.size())) != 0) {
 			logError(SDL_GetError());
+			logError(std::to_string(sdl_audio_device_id).c_str());
 			process_audio_active = false;
 			break;
 		}
